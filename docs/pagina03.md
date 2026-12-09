@@ -41,10 +41,12 @@ Para navegar pelos detalhes do pedido, clique no botão <svg xmlns="http://www.w
 
 
 #### <span style="background-color: #4682B4; border-radius: 5px; padding: 6px; color: #FFFFFF "> Investigados </span>
-<p style="text-align: justify;">Permite visualizar, editar e excluir os investigados cadastrados no pedido e possibilita o cadastramento de novos investigados, tanto de “pessoa física” quanto de “pessoa jurídica”. </p>
+<p style="text-align: justify;">
+    Permite visualizar os investigados cadastrados no pedido e os serviços aos quais cada investigado está vinculado.
+</p>
 
 #### <span style="background-color: #4682B4; border-radius: 5px; padding: 6px; color: #FFFFFF "> Anexos </span>
-<p style="text-align: justify;">Permite anexar arquivos no sistema. Funciona de maneira similar ao recurso “Anexar Arquivo’ da maioria das ferramentas de e-mail. O sistema suporta anexos de arquivos de até 25MB. </p>
+<p style="text-align: justify;">Permite anexar arquivos no sistema. Funciona de maneira similar ao recurso “Anexar Arquivo’ da maioria das ferramentas de e-mail. </p>
     
 <p class="atencao" style="text-align: justify; border: 4px solid yellow; padding: 20px;"> Após clicar no botão “Anexar” irá aparecer uma janela pop-up (Figura 25) na qual será possível localizar o arquivo em seu computador. Selecione o tipo de anexo (preenchimento obrigatório), a data de elaboração e insira uma observação (preenchimento não obrigatório) para o documento. Por fim, clique em “Enviar anexos”. </p>
 
@@ -112,7 +114,7 @@ Autorizações: </strong>utilizado para que o membro titular do pedido possa aut
 *Figura 32 - Acessar relatórios*. <br>
 
 <ul>
-<li style="text-align: justify;">Visualizar a lista de investigados e a situação de suas respectivas contas em relação às transmissões. São duas tabelas, a primeira agrupada por investigado (Figura 33) e a segunda por banco (Figura 34): </li>
+<li style="text-align: justify;">Visualizar a lista de alvos e a situação de suas respectivas contas em relação às transmissões. São duas tabelas, a primeira agrupada por alvo (Figura 33) e a segunda por banco (Figura 34): </li>
 </ul>
 
 ![Login](img/Investigados.png)
@@ -121,17 +123,17 @@ Autorizações: </strong>utilizado para que o membro titular do pedido possa aut
 ![Login](img/AbaBancos.png)
 *Figura 34 - Bancos*. <br>
 
-<p style="text-align: justify;">A partir dessa janela, clicando em "Detalhes", poderão ser obtidas outras informações a respeito das transmissões como, por exemplo, dados do investigado, números de contas, agências e bancos, nível de identificação da origem e destino, períodos etc. (Figura 35) </p>  
+<p style="text-align: justify;">A partir dessa janela, clicando em "Detalhes", poderão ser obtidas outras informações a respeito das transmissões como, por exemplo, dados do alvo, números de contas, agências e bancos, nível de identificação da origem e destino, períodos etc. (Figura 35) </p>  
 
 ![Login](img/ContasRelacionadas.png)
 *Figura 35 - Aba "Contas Relacionadas"*. <br>
 
 As colunas da tabela contidas nessa janela possuem o seguinte significado: 
 <ul style="padding-left: 30px;">
-<li style="text-align: justify; list-style-type: circle;">CPF/CNPJ: CPF ou CNPJ do investigado. </li>
-<li style="text-align: justify; list-style-type: circle;">Investigado: nome do investigado.   </li>
-<li style="text-align: justify; list-style-type: circle;">Agência: número da agência bancária do investigado.   </li>
-<li style="text-align: justify; list-style-type: circle;">Conta: número da conta bancária do investigado.  </li>
+<li style="text-align: justify; list-style-type: circle;">CPF/CNPJ: CPF ou CNPJ do alvo. </li>
+<li style="text-align: justify; list-style-type: circle;">Alvo: nome do alvo.   </li>
+<li style="text-align: justify; list-style-type: circle;">Agência: número da agência bancária do alvo.   </li>
+<li style="text-align: justify; list-style-type: circle;">Conta: número da conta bancária do alvo.  </li>
 <li style="text-align: justify; list-style-type: circle;">Tipo: tipo da conta bancária (conta corrente, poupança, investimento etc.). </li>
 <li style="text-align: justify; list-style-type: circle;">Ident.: percentual de identificação dos registros que compõem o extrato da conta transmitida. Algumas transações bancárias tais como TED, DOC e outras devem ser identificadas de modo a facilitar análises bancárias.  </li>
 <li style="text-align: justify; list-style-type: circle;">Qtd: quantidade de linhas que compõem o extrato da conta transmitida.  </li>
@@ -193,18 +195,63 @@ As colunas da tabela contidas nessa janela possuem o seguinte significado:
 
 <strong>Sistema de Investigação Fiscal.</strong><br>
 
-<p style="text-align: justify;">Aba de acompanhamento do afastamento de sigilo fiscal do caso (Figura 39), onde é possível anexar os arquivos de dados fiscais, baixar minuta e cadastrar investigados (pessoa física ou pessoa jurídica). </p>
+<p style="text-align: justify;">Aba de acompanhamento do afastamento de sigilo fiscal do caso (Figura 39), onde é possível anexar os arquivos de dados fiscais e cadastrar alvos (pessoa física ou pessoa jurídica). </p>
 
 ![Login](img/AbaSifisco.png)<br>
 *Figura 39 - Aba SIFISCO*.<br><br>
 
-<p style="text-align: justify;">Caso deseje adicionar arquivos extras após uma primeira inserção, selecione "Complementar dados fiscais" e anexe. O tamanho máximo dos arquivos deve ser de 25MB. Também é possível baixar arquivo ZIP de todos os dados fiscais do pedido. Para isso, basta clicar em "Baixar dados fiscais" (Figura 40).</p>
+<p style="text-align: justify;">
+    Caso deseje adicionar arquivos fiscais complementares após a primeira 
+    inserção, basta arrastá-los para a área de upload e realizar a anexação. 
+    Cada arquivo deverá respeitar o limite máximo de <strong>25 MB</strong>.
+
+    <br><br>
+
+    Logo abaixo da área de upload, será disponibilizada uma tabela contendo 
+    todos os arquivos fiscais anexados ao pedido, com opções para realizar 
+    o download ou a exclusão de cada arquivo, conforme ilustrado na 
+    Figura 40.
+</p>
 
 ![Login](img/Complementar.png)<br>
 *Figura 40 - Complementar dados fiscais*.<br><br><br>
 
 <p style="text-align: justify;"> </p>
 
+### <span style="background-color: #4682B4; border-radius: 5px; padding: 6px; color: #FFFFFF"> RIF </span><br>
+
+<strong>Relatório de Inteligência Financeira.</strong><br>
+
+<p style="text-align: justify;">
+    Aba de acompanhamento do serviço de Análise de Relatório de Inteligência 
+    Financeira (Figura 41), onde é possível anexar os arquivos referentes 
+    ao RIF e cadastrar alvos (pessoa física ou pessoa jurídica).
+</p>
+
+<br>
+IMAGEM<br><br>
+
+<p style="text-align: justify;">
+    Caso deseje adicionar arquivos complementares após a primeira 
+    inserção, basta arrastá-los para a área de upload e realizar a anexação. 
+    Cada arquivo deverá respeitar o limite máximo de <strong>25 MB</strong>.
+
+    <br><br>
+
+    Os arquivos deverão ser anexados nos formatos 
+    <strong>.csv (Ocorrências, Comunicações e Envolvidos)</strong> 
+    e <strong>.pdf (RIF)</strong>.
+
+    <br><br>
+
+    Logo abaixo da área de upload, será disponibilizada uma tabela contendo 
+    todos os arquivos do RIF anexados ao pedido, com opções para realizar 
+    o download ou a exclusão de cada arquivo, conforme ilustrado na 
+    Figura 42.
+</p>
+
+<br>
+IMAGEM<br><br>
 
 
 

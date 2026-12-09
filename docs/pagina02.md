@@ -374,6 +374,33 @@ Caso ocorra o envio do PQS ao Judiciário com um número de caso incorreto, assi
 Por fim, sugerimos que a minuta seja utilizada como anexo do PQS! 
 </p><br>
 
+## <span style="background-color: #4682B4; border-radius: 5px; padding: 6px; color: #FFFFFF"> Análise de dados fiscais </span>
+
+<p style="text-align: justify;">
+    Nesta etapa, deverá ser realizado o cadastro dos alvos para os quais 
+    se deseja solicitar a análise de dados fiscais, informando o período 
+    inicial e final no formato de <strong>ano-calendário</strong>.
+
+    <br><br>
+
+    Cabe ressaltar que somente poderão ser informados anos anteriores 
+    ao ano vigente, não sendo permitida a seleção do ano atual ou de 
+    anos posteriores, conforme ilustrado na imagem abaixo.
+</p>
+
+<!-- Inserir imagem da tela de cadastro dos alvos -->
+
+<br>
+
+<p style="text-align: justify;">
+    Após concluir o cadastro dos alvos e clicar no botão “Avançar”, 
+    será disponibilizada uma tela para anexar os arquivos fiscais, 
+    caso o demandante já os possua, conforme ilustrado na imagem abaixo.
+</p>
+
+<!-- Inserir imagem da tela de upload dos arquivos fiscais -->
+
+<br>
 
 ## <span style="background-color: #4682B4; border-radius: 5px; padding: 6px; color: #FFFFFF"> Afastamento de sigilo telefônico - SITTEL </span>
 
@@ -392,11 +419,10 @@ Por fim, sugerimos que a minuta seja utilizada como anexo do PQS!
 
     <br><br>
 
-    Assim, <strong>caso o usuário tenha cadastrado um pedido selecionando 
-    o serviço “Afastamento de sigilo telefônico - SITTEL”</strong>, será 
-    redirecionado para a tela de formulário de “cadastro do SITTEL”, 
-    na qual deverão ser preenchidas as informações referentes à 
-    solicitação judicial.
+    <strong>Caso o usuário tenha selecionado o serviço “Afastamento de 
+    Sigilo Telefônico - SITTEL”</strong>, deverá prosseguir com o cadastro 
+    dos alvos para os quais deseja solicitar o afastamento de sigilo 
+    telefônico, preenchendo as informações necessárias para cada alvo.
 
     <br><br>
 
@@ -450,7 +476,7 @@ Por fim, sugerimos que a minuta seja utilizada como anexo do PQS!
 *Figura 18 - Baixar minuta*. <br><br>
 
 
-## <span style="background-color: #4682B4; border-radius: 5px; padding: 6px; color: #FFFFFF"> Dados Cadastrais/Extrajudicial (SITTEL) </span>
+## <span style="background-color: #4682B4; border-radius: 5px; padding: 6px; color: #FFFFFF"> Dados Cadastrais/Extrajudicial - SITTEL </span>
 
 <p style="text-align: justify;">
     O serviço de Dados Cadastrais/Extrajudicial (SITTEL) destina-se 
@@ -460,11 +486,11 @@ Por fim, sugerimos que a minuta seja utilizada como anexo do PQS!
 
     <br><br>
 
-    Assim, <strong>caso o usuário tenha cadastrado um pedido selecionando 
-    o serviço “Dados Cadastrais/Extrajudicial (SITTEL)”</strong>, será 
-    redirecionado para a tela de formulário de “cadastro do SITTEL”, 
-    na qual deverão ser preenchidas as informações referentes à 
-    requisição extrajudicial.
+    <strong>Caso o usuário tenha selecionado o serviço 
+    “Dados Cadastrais/Extrajudicial (SITTEL)”</strong>, deverá prosseguir 
+    com o cadastro dos alvos para os quais deseja solicitar os dados 
+    cadastrais telefônicos, preenchendo as informações necessárias 
+    para cada alvo.
 
     <br><br>
 
@@ -509,10 +535,57 @@ Por fim, sugerimos que a minuta seja utilizada como anexo do PQS!
 
 <br>
 
+
+## <span style="background-color: #4682B4; border-radius: 5px; padding: 6px; color: #FFFFFF"> Análise de Relatório de Inteligência Financeira - RIF </span>
+
+<p style="text-align: justify;">
+    Nesta etapa, deverá ser realizado o cadastro dos alvos para os quais 
+    se deseja solicitar a Análise de Relatório de Inteligência Financeira 
+    (RIF), sendo necessário informar apenas o <strong>CPF/CNPJ e Nome</strong> 
+    de cada alvo, conforme ilustrado na imagem abaixo.
+</p>
+
+<!-- Inserir imagem da tela de cadastro dos alvos -->
+
+<br>
+
+<p style="text-align: justify;">
+    Após concluir o cadastro dos alvos e clicar no botão “Avançar”, 
+    será disponibilizada uma tela para anexar os arquivos referentes 
+    ao Relatório de Inteligência Financeira (RIF), caso o demandante 
+    já os possua.
+
+    <br><br>
+
+    Os arquivos deverão ser anexados conforme os seguintes formatos:
+</p>
+
+<ul>
+    <li><strong>Ocorrências:</strong> formato .csv;</li>
+    <li><strong>Comunicações:</strong> formato .csv;</li>
+    <li><strong>Envolvidos:</strong> formato .csv;</li>
+    <li><strong>RIF:</strong> formato .pdf.</li>
+</ul>
+
+<p style="text-align: justify;">
+    A tela de upload dos arquivos é apresentada na imagem abaixo.
+</p>
+
+<!-- Inserir imagem da tela de upload dos arquivos do RIF -->
+
+<br>
+
+
+
+
 <p style="text-align: justify;"><span style="background-color: #c9ebff; border-radius: 5px; padding: 7px; color: #000000; font-weight: bold; ">5</span> Por fim, é disponibilizada a página que possibilita a inclusão de arquivos (Upload) no pedido e o botão “Finalizar” para a conclusão do cadastro do novo pedido, conforme figura a seguir (Figura 19): </p>
 
 ![Login](img/UploadArquivos.png)
 *Figura 19 - Upload de Arquivos*. <br><br>
+
+
+
+
 
 ## <span style="background-color: #4682B4; border-radius: 5px; padding: 6px; color: #FFFFFF "> Pedido pronto</span>
 
