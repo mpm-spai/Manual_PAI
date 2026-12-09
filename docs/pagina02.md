@@ -42,6 +42,88 @@ Na formulação de um novo pedido, além do campo necessidades, há uma lista de
 ![Login](img/ServiçoDestacado.png)
 *Figura 11 - Serviços*. <br><br>
 
+#### <span style="background-color: #4682B4; border-radius: 5px; padding: 6px; color: #FFFFFF"> Afastamento de Sigilo Bancário - SIMBA/Pensão </span>
+
+<p style="text-align: justify;">
+    <strong>Descrição do serviço: </strong>
+    Cadastramento de caso para afastamento de sigilo bancário, bem como recepção, 
+    higienização e disponibilização dos dados transmitidos pelo Banco Central 
+    e pelas instituições financeiras ao demandante.
+
+    <br><br>
+
+    Esta modalidade é destinada especificamente aos casos de estelionato 
+    previdenciário, contemplando a geração automática de relatório de análise 
+    bancária, com ênfase nas movimentações financeiras realizadas após o 
+    falecimento do pensionista.
+
+    <br><br>
+
+    Para a utilização deste serviço, é obrigatório informar a 
+    <strong>data do óbito</strong> do pensionista.
+
+    <br><br>
+
+    <strong>Unidade prestadora:</strong> 
+    Seção de Tratamento de Dados Sigilosos.
+
+    <br><br>
+
+    <strong>Entregas: </strong>
+    Resumo do trabalho de tratamento de dados bancários do caso, acompanhado 
+    de relatório de análise bancária gerado automaticamente (RAP), contendo 
+    informações sobre as operações de crédito e débito realizadas após a 
+    data do óbito do pensionista, identificação de contas transitórias e 
+    locais de realização de saques. Adicionalmente, é disponibilizado arquivo 
+    em formato Excel contendo os extratos das contas bancárias abrangidas 
+    pelo afastamento de sigilo.
+
+    <br><br>
+
+    <strong>Produto:</strong>
+</p>
+
+<ul>
+    <li style="text-align: justify">
+        <i>Relatório de Pendências:</i> 
+        para cobranças aos bancos em mora.
+    </li>
+
+    <li style="text-align: justify">
+        <i>Relatório de Identificação de Operações Bancárias:</i> 
+        para cobranças de identificação dos depositantes e beneficiários 
+        de operações financeiras.
+    </li>
+
+    <li style="text-align: justify">
+        <i>Relatório de Respostas às Diligências:</i> 
+        para atestar quais diligências foram cumpridas pelas 
+        instituições financeiras.
+    </li>
+
+    <li style="text-align: justify">
+        <i>Relatório de Validação de Dados:</i> 
+        para atestar que os dados foram transmitidos e tratados de 
+        acordo com parâmetros mínimos de aceitabilidade.
+    </li>
+
+    <li style="text-align: justify">
+        <i>RAP:</i> 
+        relatório de análise bancária gerado automaticamente, contendo 
+        informações sobre as operações de crédito e débito posteriores 
+        à data do óbito do pensionista, contas transitórias e locais 
+        de realização de saques.
+    </li>
+
+    <li style="text-align: justify">
+        <i>Extratos Bancários em Excel:</i> 
+        arquivo contendo os extratos das contas bancárias abrangidas 
+        pelo afastamento de sigilo.
+    </li>
+</ul>
+
+<br>
+
 #### <span style="background-color: #4682B4; border-radius: 5px; padding: 6px; color: #FFFFFF "> Afastamento de Sigilo Bancário - SIMBA </span>
 <p style="text-align: justify;"><strong>Descrição do serviço: </strong> cadastramento de caso para afastamento de sigilo bancário, bem como, recepção, higienização e disponibilização dos dados transmitidos pelo Banco Central e pelas instituições financeiras ao demandante. <br><br> Esta opção acionada isoladamente NÃO gera análise de dados bancários, mas tão somente a disponibilização dos dados ao solicitante, após tratamento. <br><br><strong>Unidade prestadora:</strong> Seção de Tratamento de Dados Sigilosos. <br><br><strong>Entregas: </strong>Resumo do trabalho de tratamento de dados bancários do caso. <br><br><strong>Produto:</strong> 
 <ul>
@@ -65,6 +147,76 @@ Na formulação de um novo pedido, além do campo necessidades, há uma lista de
 <li style="text-align: justify"><i>Relatório de Análise - RA </i></li>
 </ul>
 </p><br>
+
+#### <span style="background-color: #4682B4; border-radius: 5px; padding: 6px; color: #FFFFFF "> Análise de Relatório de Inteligência Financeira </span>
+<p style="text-align: justify;"><strong>Descrição do serviço: </strong> são realizadas análises das informações constantes nos Relatórios de Inteligência Financeira (RIF), produzidos pelo Conselho de Controle de Atividades Financeiras (Coaf), observadas as necessidades relatadas no PAI, sobretudo em relação à hipótese investigativa formulada pelo Membro solicitante, no intuito de identificar elementos que subsidiem a investigação. A ênfase reside na identificação de operações financeiras atípicas, possíveis incompatibilidades entre as movimentações financeiras e a capacidade econômico-financeira dos envolvidos, bem como na identificação de vínculos entre pessoas físicas e jurídicas relacionadas aos fatos investigados.
+<br><br><strong>Unidade prestadora:</strong> Divisão de Análise <br><br>
+<strong>Entregas: </strong> Análise das comunicações de operações financeiras constantes nos Relatórios de Inteligência Financeira, identificação dos principais envolvidos, dos valores movimentados, das operações atípicas e dos vínculos financeiros existentes entre pessoas físicas e jurídicas. Identificação de possíveis indícios de lavagem de dinheiro, ocultação patrimonial e outras irregularidades financeiras, considerando o contexto e a hipótese investigativa apresentada pelo Membro solicitante.
+<br><br><strong>Produto:</strong> 
+<ul>
+<li style="text-align: justify"><i>Relatório de Análise - RA </i></li>
+</ul>
+</p><br>
+
+#### <span style="background-color: #4682B4; border-radius: 5px; padding: 6px; color: #FFFFFF">Dados Cadastrais/ Extrajudicial (SITTEL)</span>
+
+<p style="text-align: justify;">
+    <strong>Descrição do serviço: </strong>
+    Cadastramento de caso para solicitação extrajudicial de dados cadastrais 
+    telefônicos, bem como recepção, higienização e disponibilização dos 
+    dados transmitidos pelas operadoras de telefonia ao demandante.
+
+    <br><br>
+
+    Esta modalidade contempla a geração automática de relatório de dados 
+    cadastrais, permitindo a identificação das pessoas físicas ou jurídicas 
+    vinculadas aos terminais telefônicos solicitados, com o objetivo de 
+    subsidiar as investigações conduzidas pelo Membro solicitante.
+
+    <br><br>
+
+    Cabe ressaltar que este serviço se restringe à obtenção de dados 
+    cadastrais, não contemplando interceptações telefônicas, acesso ao 
+    conteúdo de mensagens ou extração de dados armazenados em aparelhos 
+    telefônicos.
+
+    <br><br>
+
+    <strong>Unidade prestadora:</strong>
+    Seção de Tratamento de Dados Sigilosos.
+
+    <br><br>
+
+    <strong>Entregas: </strong>
+    Resumo do trabalho de tratamento dos dados cadastrais telefônicos 
+    do caso, acompanhado de relatório gerado automaticamente, contendo, 
+    conforme os dados disponibilizados pelas operadoras de telefonia, 
+    as seguintes informações:
+</p>
+
+<ul>
+    <li>Nome da pessoa física ou jurídica vinculada ao terminal telefônico;</li>
+    <li>CPF/CNPJ;</li>
+    <li>Terminal telefônico;</li>
+    <li>Endereço cadastral;</li>
+    <li>Data de vínculo com a operadora de telefonia;</li>
+    <li>IMEI (Identificação Internacional de Equipamento Móvel).</li>
+</ul>
+
+<p style="text-align: justify;">
+    <strong>Produto:</strong>
+</p>
+
+<ul>
+    <li style="text-align: justify">
+        <i>Relatório de Dados Cadastrais:</i>
+        relatório gerado automaticamente, contendo as informações 
+        cadastrais disponibilizadas pelas operadoras de telefonia 
+        referentes aos terminais telefônicos solicitados.
+    </li>
+</ul>
+
+<br>
 
 #### <span style="background-color: #4682B4; border-radius: 5px; padding: 6px; color: #FFFFFF "> Afastamento de Sigilo Telefônico - SITTEL </span>
 <p style="text-align: justify;"><strong>Descrição do serviço: </strong>  cadastramento de caso para afastamento de sigilo telefônico, bem como, recepção, higienização e disponibilização dos dados transmitidos pelas operadoras de telefonia para realização de análise.  <br><br> A seleção desse serviço aciona automaticamente o serviço de Análise de Dados Telefônicos. <br><br> Cabe ressaltar que não se trata de escuta telefônica ou de leitura de mensagens, ações estas que dependem também da autorização judicial para que autoridade policial efetue interceptações, tampouco de descriptografia de aparelhos telefônicos para extração de imagens, dados, etc – atribuições típicas de polícia judiciária, que requer tecnologia e expertise apropriadas. <br><br><strong>Unidade prestadora:</strong> Seção de Tratamento de Dados Sigilosos <br><br><strong>Entregas: </strong>Resumo do trabalho de tratamento dos dados telefônicos do caso. <br><br><strong>Produto:</strong> 
@@ -118,25 +270,51 @@ Na formulação de um novo pedido, além do campo necessidades, há uma lista de
 
 
 ## Investigados
-<p style="text-align: justify;"><span style="background-color: #c9ebff; border-radius: 5px; padding: 7px; color: #000000; font-weight: bold; ">4</span> Na página seguinte, será disponibilizado um formulário para preenchimento das informações conhecidas pelo demandante acerca do(s) investigado(s) do pedido. Caso o pedido solicite <strong>serviços de Divisão de Análise</strong>, o formulário solicitará o preenchimento dos campos CPF/CNPJ, Nome, Período Inicial e Período Final, conforme ilustrado a seguir (Figura 12):</p>
+<p style="text-align: justify;">
+    <span style="background-color: #c9ebff; border-radius: 5px; padding: 7px; color: #000000; font-weight: bold;">4</span>
+    Na página seguinte, será disponibilizado um formulário para preenchimento das informações conhecidas pelo demandante acerca do(s) investigado(s) do pedido, contemplando os campos CPF/CNPJ e Nome. Caso o pedido contemple mais de um serviço, deverão ser selecionados, para cada investigado, os serviços aos quais ele estará vinculado, conforme ilustrado a seguir (Figura 12). Caso o pedido solicite <strong>serviços da Divisão de Análise</strong>, as datas deverão ser informadas nas telas posteriores.
+</p>
 
 ![Login](img/CadastroDeInvestigado.png)
 *Figura 12 - Cadastro de investigado(s)*. <br><br>
 
-<p style="text-align: justify;">Caso o pedido solicite <strong>serviços de Divisão de Pesquisa</strong> e/ou <strong>serviços de Divisão de Combate à Corrupção</strong>, o formulário solicitará apenas o preenchimento dos campos CPF/CNPJ e Nome, conforme ilustrado a seguir (Figura 13):</p>
+<p style="text-align: justify;">
+    Caso o pedido solicite apenas <strong>serviços da Divisão de Pesquisa</strong> 
+    e/ou <strong>serviços da Divisão de Combate à Corrupção</strong>, será 
+    disponibilizada a opção de avançar sem realizar o cadastro dos investigados. 
+    Caso o demandante opte pelo cadastramento, será possível informar apenas 
+    o nome do investigado, sem a obrigatoriedade do preenchimento do CPF/CNPJ, 
+    ou realizar o cadastro informando ambos os campos, conforme ilustrado 
+    a seguir (Figura 13):
+</p>
 
 ![Login](img/CadastroDeInvestigado(1).png)
 *Figura 13 - Cadastro de investigado(s)*. <br><br>
 
-<div style="display: flex; align-items: center; justify-content: justify; text-align: justify; width: 100%;"><svg height="35px" width="25px" style="vertical-align: middle" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 511.999 511.999" xml:space="preserve" fill="#000000" stroke="#000000"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path style="fill:#F5C525;" d="M16.242,429.476L232.332,55.195c10.518-18.219,36.814-18.219,47.333,0l216.091,374.281 c10.518,18.219-2.63,40.991-23.666,40.991H39.908C18.872,470.467,5.723,447.695,16.242,429.476z"></path> <g><path style="fill:#EFEFEF;" d="M255.999,322.45L255.999,322.45c-14.172,0-25.66-11.488-25.66-25.66V172.87 c0-14.172,11.488-25.66,25.66-25.66l0,0c14.172,0,25.66,11.488,25.66,25.66v123.92C281.659,310.962,270.171,322.45,255.999,322.45z "></path><circle style="fill:#EFEFEF;" cx="256.001" cy="397.558" r="25.034"></circle></g><g><path style="fill:#231F20;" d="M506.597,423.218L290.506,48.937C283.304,36.462,270.404,29.014,256,29.014 c-14.404,0-27.304,7.448-34.506,19.922L5.402,423.218c-7.202,12.475-7.202,27.37,0,39.845 c7.202,12.475,20.103,19.922,34.507,19.922h432.183c14.405,0,27.305-7.448,34.507-19.922 C513.799,450.588,513.799,435.692,506.597,423.218z M484.917,450.545c-1.286,2.227-5.108,7.405-12.826,7.405H39.908 c-7.718,0-11.541-5.178-12.826-7.405c-1.286-2.227-3.859-8.126,0-14.81L243.172,61.454c3.859-6.683,10.255-7.405,12.826-7.405 s8.967,0.722,12.826,7.405l216.091,374.281C488.775,442.419,486.201,448.318,484.917,450.545z"></path><path style="fill:#231F20;" d="M255.999,134.692c-21.051,0-38.177,17.126-38.177,38.177v123.92 c0,21.051,17.126,38.178,38.177,38.178s38.177-17.126,38.177-38.177V172.87C294.176,151.818,277.05,134.692,255.999,134.692z M269.142,296.79c0,7.247-5.896,13.143-13.143,13.143s-13.143-5.896-13.143-13.143V172.87c0-7.247,5.896-13.143,13.143-13.143 s13.143,5.896,13.143,13.143V296.79z"></path><path style="fill:#231F20;" d="M255.999,360.002c-20.706,0-37.552,16.846-37.552,37.552c0,20.706,16.846,37.552,37.552,37.552 s37.552-16.846,37.552-37.552C293.55,376.848,276.705,360.002,255.999,360.002z M255.999,410.071 c-6.902,0-12.517-5.615-12.517-12.517c0-6.902,5.615-12.517,12.517-12.517s12.517,5.615,12.517,12.517 C268.516,404.455,262.901,410.071,255.999,410.071z"></path></g></g></svg><p style="margin-left: 10px;">Para cadastrar vários investigados de uma vez só, basta clicar no botão <strong>"Cadastro múltiplo"</strong>, separando os números de CPF/CNPJ por vírgula.</p></div>
-
-<p style="text-align: justify;">O processo poderá ser repetido enquanto houver investigados a serem cadastrados. Todos os investigados serão incluídos em série na tabela. <br><br> É possível, também, através da tabela, editar e excluir dados já cadastrados. O cadastramento de investigados também é aproveitado para outros serviços selecionados dentro da plataforma. </p><br>
+<p style="text-align: justify;">
+    É possível, também, através da tabela, editar e excluir os dados dos investigados já cadastrados.
+</p>
+<br>
 
 ## <span style="background-color: #4682B4; border-radius: 5px; padding: 6px; color: #FFFFFF"> Afastamento de Sigilio Bancário SIMBA </span>
 <p style="text-align: justify;"><strong> Caso seja solicitado o serviço “Afastamento de Sigilo Bancário Simba” </strong>, o sistema solicitará que o usuário preencha os campos referentes aos dados gerais do afastamento de sigilo bancário a ser requerido ao Juiz (Figura 14). </p>
 
 ![Login](img/AfastamentoDeSigiloBancário.png)
 *Figura 14 - Cadastro Afastamento de Sigilo Bancário*. <br><br>
+
+
+<p style="text-align: justify;">
+    Caso o pedido contemple mais de um serviço e existam investigados vinculados ao SIMBA, será exibida uma modal (janela na página) perguntando se o usuário deseja utilizar o período informado no serviço de Afastamento de Sigilo Bancário como referência para os alvos bancários.
+
+    <br><br>
+
+    Caso o usuário não deseje utilizar o mesmo período, será aberta uma nova modal para preenchimento das datas inicial e final do afastamento de sigilo bancário.
+</p>
+
+ 
+<p style="text-align: justify; border: 4px solid yellow; padding: 15px;" >ADICIONAR IMAGEM AQUI</p>
+
+
 
 <p class="atencao" style="text-align: justify; border: 4px solid yellow; padding: 15px;">  Diferença entre serviço de "Afastamento de sigilo bancário" e "Análise de dados bancários": </p>
 
@@ -159,31 +337,177 @@ Por fim, sugerimos que a minuta seja utilizada como anexo do PQS!
 </p><br>
 
 
-## <span style="background-color: #4682B4; border-radius: 5px; padding: 6px; color: #FFFFFF "> Afastamento de sigilo telefônico - SITTEL </span>
+## <span style="background-color: #4682B4; border-radius: 5px; padding: 6px; color: #FFFFFF"> Afastamento de Sigilio Bancário SIMBA/ Pensão </span>
 
-<p style="text-align: justify;">O SITTEL é um sistema de investigação de registros telefônico e telemático, tendo sido desenvolvido para recebimento e processamento de dados decorrentes de afastamento de sigilo de registros de telefone autorizado pela Justiça. <br><br> Pelo sistema, é possível transmitir as ordens judiciais e ofícios requisitórios (ofício extrajudicial) diretamente para as operadoras de telefonia, por meio tecnológico seguro. O SITTEL não realiza interceptação telefônica e nem afastamento do sigilo telemático. 
+<p style="text-align: justify;"><strong> Caso seja solicitado o serviço “Afastamento de Sigilo Bancário SIMBA/ Pensão” </strong>, o sistema solicitará que o usuário preencha os campos referentes aos dados gerais do afastamento de sigilo bancário a ser requerido ao Juiz (Figura 14). </p>
 
- Assim, <strong>caso o usuário tenha cadastrado um pedido selecionando o serviço “Afastamento de sigilo telefônico - SITTEL” </strong>, será redirecionado para a tela de formulário de “cadastro do SITTEL”. Nela, é necessário informar qual o tipo de solicitação desejada, "Judicial" ou "Requisição direta (Extrajudicial)" (Figura 16).</p>
+![Login](img/AfastamentoDeSigiloBancário.png)
+*Figura 14 - Cadastro Afastamento de Sigilo Bancário*. <br><br>
 
- <ul>
-    <li style="text-align: justify;"><strong>Pedido judicial:</strong> pedido que depende da decisão judicial ser proferida pelo juíz. As respostas poderão conter as seguintes informações, dependendo do tipo de alvo solicitado: dados cadastrais, históricos de chamadas, histórico de chamadas (com dados de interlocutores), histórico de IMEI e histórico de conexões. Os tipos de alvos solicitados poderão ser: pessoa física; pessoa jurídica; terminal; outros documentos (passaporte, RG, RNE); IMEI (Identificação Internacional de Equipamento Móvel); ERB (Estação Rádio Base); Localização (a partir da Latitude e Longitude); Endereço e IP/Porta.   </li>
-    <li style="text-align: justify;"><strong> Pedido extrajudicial: </strong> pedido em que o próprio demandante solicita e assina a requisição. Terá como resposta os dados cadastrais e IMEI. Os alvos solicitados poderão ser do tipo: pessoa física; pessoa jurídica; terminal; outros documentos (passaporte, RG, RNE); IMEI (Identificação Internacional de Equipamento Móvel); ERB (Estação Rádio Base); Localização (a partir da Latitude e Longitude); Endereço e IP/Porta.  </li><br>
- </ul>
+
+<p style="text-align: justify;">
+    Para prosseguir, será necessário realizar o cadastro do ex-pensionista, informando obrigatoriamente a <strong>data do óbito</strong> e o período de afastamento de sigilo bancário, conforme ilustrado na imagem abaixo. Caso existam outros suspeitos envolvidos na investigação, estes deverão ser cadastrados na etapa seguinte, conforme demonstrado na imagem correspondente.
+</p>
+
+ 
+<p style="text-align: justify; border: 4px solid yellow; padding: 15px;" >ADICIONAR IMAGEM AQUI</p>
+
+
+
+<p class="atencao" style="text-align: justify; border: 4px solid yellow; padding: 15px;">  Diferença entre serviço de "Afastamento de sigilo bancário SIMBA/ Pensão" e "Afastamento de sigilo bancário SIMBA": </p>
+
+![Login](img/AfastamentoAnalise.png) <br>
+*Figura 15 - Cadastro Afastamento de Sigilo Bancário*. <br><br>
+
+<p style="text-align: justify;">Uma exigência do sistema para pedidos com o serviço de afastamento de sigilo é o <strong> download da minuta </strong>, passo este que é obrigatório para o prosseguimento do processo de cadastro por meio do botão “Baixar minuta”.</p>
+
+<p class="atencao" style="text-align: justify; border: 4px solid yellow; padding: 20px;"> <strong>Não copie e cole a minuta!</strong> A ação de copiar e colar, comumente utilizada pelos usuários, pode gerar grandes transtornos ao trâmite do afastamento de sigilo bancário via SIMBA. Por exemplo, se o número do caso for incorretamente informado, irá causar uma série de problemas, como: <br><br>
+    - Os dados bancários transmitidos cairão em outro caso; <br>
+    - Contamina a prova; <br>
+    - Acaba por evidenciar dados de outro caso guardado por sigilo; <br>
+    - Impossibilita o controle dos dados que deverão ser transmitidos pelos Bancos, inviabilizando, por conseguinte, eventuais cobranças de mora; <br>
+    - Causa ruídos de comunicação entre a SPAI, o Judiciário, o BACEN e as instituições financeiras;  <br>
+    - Possibilita que as instituições financeiras aleguem o não recebimento de nenhuma determinação do Banco Central para transmitir eventuais dados pendentes. <br><br>
+
+Caso ocorra o envio do PQS ao Judiciário com um número de caso incorreto, assim que detectado o equívoco, será necessária a reiteração do pedido à autoridade judiciária. O membro deverá refazer o pedido, gerar nova minuta (com novo número) e reiterar o pedido ao Juiz, sendo que esse trâmite poderá causar uma excessiva demora até a análise do caso. <br><br>
+
+Por fim, sugerimos que a minuta seja utilizada como anexo do PQS! 
+</p><br>
+
+
+## <span style="background-color: #4682B4; border-radius: 5px; padding: 6px; color: #FFFFFF"> Afastamento de sigilo telefônico - SITTEL </span>
+
+<p style="text-align: justify;">
+    O SITTEL é um sistema de investigação de registros telefônicos e 
+    telemáticos, desenvolvido para recebimento e processamento de dados 
+    decorrentes de afastamento de sigilo de registros telefônicos 
+    autorizado pela Justiça.
+
+    <br><br>
+
+    Pelo sistema, é possível transmitir as ordens judiciais diretamente 
+    às operadoras de telefonia, por meio tecnológico seguro. O SITTEL 
+    não realiza interceptação telefônica nem afastamento do sigilo 
+    telemático.
+
+    <br><br>
+
+    Assim, <strong>caso o usuário tenha cadastrado um pedido selecionando 
+    o serviço “Afastamento de sigilo telefônico - SITTEL”</strong>, será 
+    redirecionado para a tela de formulário de “cadastro do SITTEL”, 
+    na qual deverão ser preenchidas as informações referentes à 
+    solicitação judicial.
+
+    <br><br>
+
+    O pedido judicial depende de decisão judicial proferida pelo juiz. 
+    As respostas poderão conter as seguintes informações, dependendo 
+    do tipo de alvo solicitado: dados cadastrais, histórico de chamadas, 
+    histórico de chamadas com dados de interlocutores, histórico de IMEI 
+    e histórico de conexões.
+
+    <br><br>
+
+    Os tipos de alvos solicitados poderão ser: pessoa física; pessoa 
+    jurídica; terminal; outros documentos (passaporte, RG, RNE); 
+    IMEI (Identificação Internacional de Equipamento Móvel); 
+    ERB (Estação Rádio Base); Localização (a partir da latitude e 
+    longitude); Endereço e IP/Porta.
+</p>
+
+<br>
 
 ![Login](img/FormCadastroDoSittel.png)
 *Figura 16 - Formulário de "Cadastro do SITTEL"*. <br><br>
 
-<p style="text-align: justify;">Ao clicar em cadastrar alvo, uma modal (janela na página) será aberta (Figura 17) e o usuário poderá escolher qual quebra de sigilo deseja: CPF/CNPJ, Terminal, “Outros tipos de documentos” (passaporte, RNE...), IMEI (Identificação Internacional de Equipamento Móvel) e IP/Porta. <br><br>
+<p style="text-align: justify;">
+    Ao clicar em “Cadastrar alvo”, uma modal (janela na página) será aberta 
+    (Figura 17), na qual o usuário poderá escolher o tipo de alvo para o 
+    qual deseja solicitar o afastamento de sigilo: CPF/CNPJ, Terminal, 
+    “Outros tipos de documentos” (passaporte, RNE...), IMEI (Identificação 
+    Internacional de Equipamento Móvel) e IP/Porta.
 
-Além disso, também é possível requerer informações adicionais de interlocutores (pessoas que tiveram interações telefônicas com o investigado), dados de ERB (informações relacionadas a uma Estação Rádio Base, possibilitando saber à qual torre telefônica o investigado estava conectado) e de histórico de conexões. <br><br>
+    <br><br>
 
-Uma exigência do sistema para pedidos com o serviço de afastamento de sigilo é o <strong> download da minuta </strong>, passo este que é obrigatório para o prosseguimento do processo de cadastro por meio do botão “Baixar minuta” (Figura 18). </p>
+    Além disso, também é possível requerer informações adicionais de 
+    interlocutores (pessoas que tiveram interações telefônicas com o 
+    investigado), dados de ERB (informações relacionadas a uma Estação 
+    Rádio Base, possibilitando identificar a qual torre telefônica 
+    o investigado estava conectado), dados de IMEI e histórico de conexões.
+
+    <br><br>
+
+    Uma exigência do sistema para pedidos com o serviço de afastamento 
+    de sigilo telefônico é o <strong>download da minuta</strong>, etapa 
+    obrigatória para o prosseguimento do processo de cadastro, por meio 
+    do botão “Baixar minuta” (Figura 18).
+</p>
 
 ![Login](img/TipoDeRequisição.png)
 *Figura 17 - Modo de seleção de tipo de requisição*. <br><br>
 
 ![Login](img/BaixarMinuta.png)
 *Figura 18 - Baixar minuta*. <br><br>
+
+
+## <span style="background-color: #4682B4; border-radius: 5px; padding: 6px; color: #FFFFFF"> Dados Cadastrais/Extrajudicial (SITTEL) </span>
+
+<p style="text-align: justify;">
+    O serviço de Dados Cadastrais/Extrajudicial (SITTEL) destina-se 
+    à obtenção de dados cadastrais telefônicos por meio de requisições 
+    extrajudiciais, permitindo o encaminhamento de ofícios requisitórios 
+    diretamente às operadoras de telefonia, por meio tecnológico seguro.
+
+    <br><br>
+
+    Assim, <strong>caso o usuário tenha cadastrado um pedido selecionando 
+    o serviço “Dados Cadastrais/Extrajudicial (SITTEL)”</strong>, será 
+    redirecionado para a tela de formulário de “cadastro do SITTEL”, 
+    na qual deverão ser preenchidas as informações referentes à 
+    requisição extrajudicial.
+
+    <br><br>
+
+    Nesta modalidade, o próprio demandante solicita e assina a 
+    requisição. As respostas das operadoras de telefonia são utilizadas 
+    para a geração automática de relatório de dados cadastrais, 
+    que poderá conter as seguintes informações: CPF/CNPJ, terminal 
+    telefônico, endereço, data de vínculo com a operadora, IMEI e 
+    nome da pessoa física ou jurídica vinculada ao terminal.
+
+    <br><br>
+
+    Os tipos de alvos solicitados poderão ser: pessoa física; pessoa 
+    jurídica; terminal; outros documentos (passaporte, RG, RNE); 
+    IMEI (Identificação Internacional de Equipamento Móvel); 
+    ERB (Estação Rádio Base); Localização (a partir da latitude e 
+    longitude); Endereço e IP/Porta.
+
+    <br><br>
+
+    Cabe ressaltar que esta modalidade se restringe à obtenção de 
+    dados cadastrais e IMEI, não contemplando interceptações telefônicas 
+    ou acesso ao conteúdo de mensagens.
+</p>
+
+<br>
+
+<p style="text-align: justify;">
+    Ao clicar em “Cadastrar alvo”, uma modal (janela na página) será aberta, 
+    na qual o usuário poderá escolher o tipo de alvo para o qual deseja 
+    solicitar os dados cadastrais: CPF/CNPJ, Terminal, “Outros tipos de 
+    documentos” (passaporte, RNE...), IMEI (Identificação Internacional 
+    de Equipamento Móvel) e IP/Porta.
+
+    <br><br>
+
+    Além dos dados cadastrais, nesta modalidade, é possível solicitar 
+    apenas informações adicionais de <strong>IMEI</strong>, não sendo 
+    disponibilizadas as opções de solicitação de dados de interlocutores, 
+    ERB ou histórico de conexões.
+</p>
+
+<br>
 
 <p style="text-align: justify;"><span style="background-color: #c9ebff; border-radius: 5px; padding: 7px; color: #000000; font-weight: bold; ">5</span> Por fim, é disponibilizada a página que possibilita a inclusão de arquivos (Upload) no pedido e o botão “Finalizar” para a conclusão do cadastro do novo pedido, conforme figura a seguir (Figura 19): </p>
 
