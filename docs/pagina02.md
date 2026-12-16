@@ -279,13 +279,21 @@ Na formulação de um novo pedido, além do campo necessidades, há uma lista de
 *Figura 12 - Cadastro de investigado(s)*. <br><br>
 
 <p style="text-align: justify;">
-    Caso o pedido solicite apenas <strong>serviços da Divisão de Pesquisa</strong> 
-    e/ou <strong>serviços da Divisão de Combate à Corrupção</strong>, será 
-    disponibilizada a opção de avançar sem realizar o cadastro dos investigados. 
-    Caso o demandante opte pelo cadastramento, será possível informar apenas 
-    o nome do investigado, sem a obrigatoriedade do preenchimento do CPF/CNPJ, 
-    ou realizar o cadastro informando ambos os campos, conforme ilustrado 
-    a seguir (Figura 13):
+    O sistema permitirá informar se o pedido possui algum prazo judicial a ser considerado. 
+    Em caso positivo, o demandante poderá indicar a data correspondente. O preenchimento 
+    dessa informação é opcional, sendo possível prosseguir sem informar uma data (Figura 58).
+</p>
+
+![Login](img/InformacaoPrazoJudicial.png)
+*Figura 58 - Informação de prazo judicial.* <br><br>
+
+<p style="text-align: justify;">
+    Na etapa seguinte, caso o pedido solicite apenas <strong>serviços da Divisão de Pesquisa</strong> 
+    e/ou <strong>serviços da Divisão de Combate à Corrupção</strong>, será disponibilizada 
+    a opção de avançar sem realizar o cadastro dos investigados. Caso o demandante opte 
+    pelo cadastramento, será possível informar apenas o nome do investigado, sem a 
+    obrigatoriedade do preenchimento do CPF/CNPJ, ou realizar o cadastro informando 
+    ambos os campos, conforme ilustrado a seguir (Figura 13):
 </p>
 
 ![Login](img/CadastroDeInvestigado(1).png)
@@ -312,7 +320,8 @@ Na formulação de um novo pedido, além do campo necessidades, há uma lista de
 </p>
 
  
-<p style="text-align: justify; border: 4px solid yellow; padding: 15px;" >ADICIONAR IMAGEM AQUI</p>
+![Login](img/AproveitarPeriodoSimba.png)
+*Figura 59 - Confirmação do período de afastamento de sigilo bancário*.<br><br>
 
 
 
@@ -350,14 +359,126 @@ Por fim, sugerimos que a minuta seja utilizada como anexo do PQS!
 </p>
 
  
-<p style="text-align: justify; border: 4px solid yellow; padding: 15px;" >ADICIONAR IMAGEM AQUI</p>
+![Login](img/InformarObito.png)
+*Figura 60 - Cadastro do ex-pensionista e período de afastamento de sigilo bancário*. <br><br>
 
 
 
 <p class="atencao" style="text-align: justify; border: 4px solid yellow; padding: 15px;">  Diferença entre serviço de "Afastamento de sigilo bancário SIMBA/ Pensão" e "Afastamento de sigilo bancário SIMBA": </p>
 
-![Login](img/AfastamentoAnalise.png) <br>
-*Figura 15 - Cadastro Afastamento de Sigilo Bancário*. <br><br>
+
+<style>
+    .tabela-comparativa {
+        width: 50%;
+        border-collapse: separate;
+        border-spacing: 5px;
+        font-family: Arial, sans-serif;
+        font-size: 14px;
+        table-layout: fixed;
+    }
+
+    .tabela-comparativa th,
+    .tabela-comparativa td {
+        padding: 12px 10px;
+        vertical-align: middle;
+    }
+
+    .tabela-comparativa th {
+        background-color: #2796CE;
+        color: #fff;
+        font-weight: bold;
+        text-align: center;
+    }
+
+    .tabela-comparativa td {
+        background-color: #D9D9D9;
+        color: #222;
+        text-align: left;
+    }
+
+    .tabela-comparativa .categoria {
+        background-color: #2796CE;
+        color: #fff;
+        font-weight: bold;
+        text-align: center;
+        width: 24%;
+    }
+
+    .tabela-comparativa ul {
+        margin: 0;
+        padding-left: 20px;
+    }
+
+    .tabela-comparativa li {
+        margin-bottom: 3px;
+    }
+</style>
+
+<table class="tabela-comparativa">
+    <thead>
+        <tr>
+            <th></th>
+            <th>Afastamento de sigilo bancário SIMBA/ Pensão</th>
+            <th>Afastamento de sigilo bancário SIMBA</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td class="categoria">SIMBA</td>
+            <td>Sim.</td>
+            <td>Sim.</td>
+        </tr>
+        <tr>
+            <td class="categoria">Escopo</td>
+            <td>
+                Somente a utilização do sistema eletrônico de transmissão de sigilo bancário (SIMBA) 
+                em casos de suspeita de fraude relacionada ao recebimento de pensão.
+            </td>
+            <td>
+                Utilização do sistema eletrônico de transmissão de sigilo bancário (SIMBA) 
+                para casos gerais de afastamento de sigilo bancário.           
+            </td>
+        </tr>
+        <tr>
+            <td class="categoria">Fases</td>
+            <td>
+                <ul>
+                    <li>Recepção;</li>
+                    <li>Tratamento.</li>
+                    <li>Geração de relatório automático.</li>
+                </ul>
+            </td>
+            <td>
+                <ul>
+                    <li>Recepção;</li>
+                    <li>Tratamento;</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td class="categoria">Produto final</td>
+            <td>
+                Relatórios de análise de pensão gerado automaticamente pelo sistema ARGUS.
+            </td>
+            <td>
+                Relatórios do Simba gerados automaticamente pelo sistema Pai.
+            </td>
+        </tr>
+        <tr>
+            <td class="categoria">Participação de analista pericial</td>
+            <td>Não.</td>
+            <td>Não.</td>
+        </tr>
+        <tr>
+            <td class="categoria">Requisição de outro serviço</td>
+            <td>Só pode ser solicitado em conjunto com o serviço de "Pesquisa de Dados Cadastrais"</td>
+            <td>
+                Pode ser solicitado em conjunto com qualquer outro serviço, exceto "Afastamento de sigilo bancário SIMBA/ Pensão".
+            </td>
+        </tr>
+    </tbody>
+</table>
+<br><br>
 
 <p style="text-align: justify;">Uma exigência do sistema para pedidos com o serviço de afastamento de sigilo é o <strong> download da minuta </strong>, passo este que é obrigatório para o prosseguimento do processo de cadastro por meio do botão “Baixar minuta”.</p>
 
@@ -388,7 +509,8 @@ Por fim, sugerimos que a minuta seja utilizada como anexo do PQS!
     anos posteriores, conforme ilustrado na imagem abaixo.
 </p>
 
-<!-- Inserir imagem da tela de cadastro dos alvos -->
+![Login](img/CadastrarAlvoFiscal.png)
+*Figura 61 - Cadastro dos alvos e definição do período de análise de dados fiscais"*. <br><br>
 
 <br>
 
@@ -398,7 +520,8 @@ Por fim, sugerimos que a minuta seja utilizada como anexo do PQS!
     caso o demandante já os possua, conforme ilustrado na imagem abaixo.
 </p>
 
-<!-- Inserir imagem da tela de upload dos arquivos fiscais -->
+![Login](img/AnexoFiscal.png)
+*Figura 62 - Tela de anexação dos arquivos fiscais"*. <br><br>
 
 <br>
 
@@ -444,7 +567,7 @@ Por fim, sugerimos que a minuta seja utilizada como anexo do PQS!
 <br>
 
 ![Login](img/FormCadastroDoSittel.png)
-*Figura 16 - Formulário de "Cadastro do SITTEL"*. <br><br>
+*Figura 16 - Tela de "Afastamento de Sigilo Telefônico - SITTEL"*. <br><br>
 
 <p style="text-align: justify;">
     Ao clicar em “Cadastrar alvo”, uma modal (janela na página) será aberta 
@@ -518,6 +641,10 @@ Por fim, sugerimos que a minuta seja utilizada como anexo do PQS!
 
 <br>
 
+![Login](img/FormCadastroDoSittelExtra.png)
+*Figura 63 - Tela de "Dados Cadastrais/Extrajudicial (SITTEL)"*. <br><br>
+
+
 <p style="text-align: justify;">
     Ao clicar em “Cadastrar alvo”, uma modal (janela na página) será aberta, 
     na qual o usuário poderá escolher o tipo de alvo para o qual deseja 
@@ -533,8 +660,8 @@ Por fim, sugerimos que a minuta seja utilizada como anexo do PQS!
     ERB ou histórico de conexões.
 </p>
 
-<br>
-
+![Login](img/TipoDeRequisiçãoExtra.png)
+*Figura 64 - Modo de seleção de tipo de requisição de dados cadastrais*. <br><br>
 
 ## <span style="background-color: #4682B4; border-radius: 5px; padding: 6px; color: #FFFFFF"> Análise de Relatório de Inteligência Financeira - RIF </span>
 
@@ -545,7 +672,8 @@ Por fim, sugerimos que a minuta seja utilizada como anexo do PQS!
     de cada alvo, conforme ilustrado na imagem abaixo.
 </p>
 
-<!-- Inserir imagem da tela de cadastro dos alvos -->
+![Login](img/CadastrarAlvoRIF.png)
+*Figura 65 - Cadastro dos alvos para análise de Relatório de Inteligência Financeira (RIF)*. <br><br>
 
 <br>
 
@@ -571,7 +699,8 @@ Por fim, sugerimos que a minuta seja utilizada como anexo do PQS!
     A tela de upload dos arquivos é apresentada na imagem abaixo.
 </p>
 
-<!-- Inserir imagem da tela de upload dos arquivos do RIF -->
+![Login](img/AnexoRIF.png)
+*Figura 66 - Tela de anexação dos arquivos do Relatório de Inteligência Financeira (RIF)*. <br><br>
 
 <br>
 

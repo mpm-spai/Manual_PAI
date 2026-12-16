@@ -229,7 +229,8 @@ As colunas da tabela contidas nessa janela possuem o seguinte significado:
 </p>
 
 <br>
-IMAGEM<br><br>
+![Login](img/ComplementarDadosRif.png)<br>
+*Figura 67 - Aba de acompanhamento do serviço de Análise de Relatório de Inteligência Financeira (RIF)*.<br><br><br>
 
 <p style="text-align: justify;">
     Caso deseje adicionar arquivos complementares após a primeira 
@@ -251,7 +252,8 @@ IMAGEM<br><br>
 </p>
 
 <br>
-IMAGEM<br><br>
+![Login](img/TabelaRIF.png)<br>
+*Figura 68 - Anexação e gerenciamento dos arquivos complementares do RIF.*.<br><br><br>
 
 
 
